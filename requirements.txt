@@ -2,3 +2,4 @@
 SQLAlchemy[asyncio]
 asyncpg
 alembic
+python-dotenv 
